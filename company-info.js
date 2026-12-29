@@ -1,7 +1,7 @@
 document.querySelectorAll('.company-name-wrap').forEach(root => {
   const trigger = root.querySelector('.company-trigger');
   const panel = root.querySelector('.company-popover');
-  const card = root.closest('.experience-card');
+  const card = root.closest('.experience-card, .campaign-card');
   let pinned = false;
   let suppressFocus = false;
   const show = () => {
